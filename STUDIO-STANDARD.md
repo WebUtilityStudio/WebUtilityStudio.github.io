@@ -43,8 +43,8 @@ Every Chrome extension built by WebUtilityStudio MUST follow a single Side Panel
    - Use timeless badges instead (e.g. `100% Local · Manifest V3 · Zero Tracking`, `100% Offline · Manifest V3`, `WebUtilityStudio · Manifest V3`).
    - Version numbers live exclusively inside extension `manifest.json`, `package.json`, git tags, and Chrome Web Store release notes.
 2. **Canonical Full YouTube URLs Only:**
-   - Always link videos using the full `https://www.youtube.com/watch?v=<ID>` format (NEVER `youtu.be/...` shortlinks).
-   - Always link the studio channel using `https://www.youtube.com/channel/UCldIDpcExVdxWv-Wg-YnRtA`.
+   - Always link videos using the full `https://www.youtube.com/watch?v=<ID>` format (NEVER short redirect links).
+   - Always link the studio channel using `https://www.youtube.com/@webutilitystudio`.
    - Always add `target="_blank" rel="noopener noreferrer"` on external Chrome Web Store, YouTube, and cross-site links where appropriate.
    - `Watch Demo` / `Watch Demo Video` hero CTA buttons MUST link directly to `https://www.youtube.com/watch?v=<ID>` (not local `#` anchors or relative stubs).
 3. **Metric Consistency:**
