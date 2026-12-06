@@ -37,8 +37,12 @@
         --emerald-hover: #047857;
         --blue-soft: #eff6ff;
         --blue-text: #1e40af;
-        --emerald-soft: #ecfdf5;
-        --emerald-text: #065f46;
+        --saltwater: #257985;
+        --saltwater-hover: #1d616b;
+        --saltwater-text: #ffffff;
+        --mint-soft: #b8ede9;
+        --mint-border: #4fa8a2;
+        --mint-text: #082429;
       }
 
       html.dark {
@@ -56,8 +60,12 @@
         --emerald-hover: #059669;
         --blue-soft: #172554;
         --blue-text: #bfdbfe;
-        --emerald-soft: #064e3b;
-        --emerald-text: #d1fae5;
+        --saltwater: #a3e4df;
+        --saltwater-hover: #b8ede9;
+        --saltwater-text: #082429;
+        --mint-soft: #1d2b30;
+        --mint-border: #a3e4df;
+        --mint-text: #f4f8f9;
       }
 
       * { box-sizing: border-box; }
@@ -120,8 +128,8 @@
 
       .btn-primary { background: var(--accent); color: #ffffff; }
       .btn-primary:hover { background: var(--accent-hover); }
-      .btn-emerald { background: var(--emerald); color: #ffffff; }
-      .btn-emerald:hover { background: var(--emerald-hover); }
+      .btn-saltwater { background: var(--saltwater); color: var(--saltwater-text); }
+      .btn-saltwater:hover { background: var(--saltwater-hover); }
       .btn-outline { background: var(--surface); color: var(--text); border-color: var(--border-strong); }
       .btn-outline:hover { background: var(--surface-alt); }
 
@@ -194,7 +202,7 @@
         border: 1px solid var(--border);
       }
       .tag-blue { background: var(--blue-soft); color: var(--blue-text); border-color: var(--border-strong); }
-      .tag-emerald { background: var(--emerald-soft); color: var(--emerald-text); border-color: var(--border-strong); }
+      .tag-saltwater { background: var(--mint-soft); color: var(--mint-text); border-color: var(--mint-border); }
 
       .actions { display: flex; flex-wrap: wrap; gap: 10px; }
 
@@ -318,32 +326,37 @@
                 role="img"
                 aria-label="SRT Subtitle Translator icon"
               >
-                <rect width="36" height="36" rx="9" fill="#059669" />
-                <rect x="7" y="9" width="22" height="18" rx="3" fill="#FFFFFF" />
-                <rect x="10" y="13" width="16" height="2.5" rx="1.25" fill="#059669" />
-                <rect x="10" y="17.5" width="12" height="2.5" rx="1.25" fill="#059669" />
-                <rect x="10" y="22" width="8" height="2" rx="1" fill="#10B981" />
+                <rect width="36" height="36" rx="9" fill="#257985" />
+                <rect x="5.5" y="8.5" width="20" height="7" rx="3.5" fill="#FFFFFF" />
+                <rect x="10.5" y="20.5" width="20" height="7" rx="3.5" fill="#A3E4DF" />
               </svg>
               <h2>SRT Subtitle Translator</h2>
             </div>
             <div class="tags">
-              <span class="tag tag-emerald">Chrome Extension</span>
-              <span class="tag">Subtitles (.srt)</span>
-              <span class="tag">Workflow Utility</span>
+              <span class="tag tag-saltwater">Chrome Side Panel</span>
+              <span class="tag">100% Local</span>
+              <span class="tag">Manifest V3</span>
             </div>
             <p>
-              Fast browser utility for translating .srt subtitle files while keeping original
-              timestamps, block indices, and clean cue formatting intact.
+              Fast local translator for .srt, .vtt, and .ass subtitle files plus YouTube &amp;
+              HTML5 video captions in 57 languages with ±0.5s timing sync, inline cue editing, and
+              bilingual export.
             </p>
           </div>
           <div class="actions">
             <a
-              class="btn btn-emerald"
+              class="btn btn-saltwater"
               href="https://chromewebstore.google.com/detail/srt-subtitle-translator/ickgeddgohknjefmfmaiifjkigeghhce"
               target="_blank"
               rel="noopener noreferrer"
             >
               Chrome Web Store
+            </a>
+            <a
+              class="btn btn-outline"
+              href="https://webutilitystudio.github.io/srt-subtitle-translator-privacy/"
+            >
+              Docs &amp; Privacy
             </a>
           </div>
         </article>
@@ -353,9 +366,21 @@
     <footer>
       <div class="container footer-row">
         <span>&copy; 2026 WebUtilityStudio &middot; Privacy-First Browser Utilities</span>
-        <a href="https://webutilitystudio.github.io/barcode-label-maker-privacy/PRIVACY.md">
-          Barcode Label Maker Privacy
-        </a>
+        <div class="actions">
+          <a href="https://webutilitystudio.github.io/barcode-label-maker-privacy/PRIVACY.md">
+            Barcode Label Maker Privacy
+          </a>
+          <a href="https://webutilitystudio.github.io/srt-subtitle-translator-privacy/privacy.html">
+            SRT Subtitle Translator Privacy
+          </a>
+          <a
+            href="https://www.youtube.com/channel/UCldIDpcExVdxWv-Wg-YnRtA"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            YouTube
+          </a>
+        </div>
       </div>
     </footer>
 
