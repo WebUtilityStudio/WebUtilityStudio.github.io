@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="WebUtilityStudio logo">
+  <rect x="0" y="0" width="512" height="512" rx="112.64" ry="112.64" fill="#2563EB" />
+  <g transform="translate(87 87) scale(3.38)">
+    <path
+      d="M 67.5 4.5 L 22.5 4.5 A 18 18 0 0 0 4.5 22.5 L 4.5 77.5 A 18 18 0 0 0 22.5 95.5 L 77.5 95.5 A 18 18 0 0 0 95.5 77.5 L 95.5 32.5"
+      fill="none"
+      stroke="#FFFFFF"
+      stroke-width="9"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M 24.5 31 L 36.5 69 L 50 44 L 63.5 69 L 75.5 31"
+      fill="none"
+      stroke="#FFFFFF"
+      stroke-width="10"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <circle cx="89.5" cy="10.5" r="10.5" fill="#10B981" />
+  </g>
+</svg>
