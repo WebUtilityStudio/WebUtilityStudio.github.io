@@ -12,7 +12,7 @@ Every extension documentation site hosted under `https://webutilitystudio.github
 | :--- | :--- |
 | `index.html` | Product landing page, core capabilities, 3-step guide, FAQ, and valid JSON-LD (`SoftwareApplication` + `VideoObject` + `sameAs`). |
 | `privacy.html` | Styled HTML Privacy Policy (Light/Dark parity with `index.html`) linked from header, CTA, footer, and Chrome Web Store dashboard. |
-| `uninstall.html` | Zero-tracking exit/feedback survey + Google Form link (`https://forms.gle/5cNPYt1mq9QMNvqy5`). |
+| `uninstall.html` | Zero-tracking exit & feedback survey form. |
 | `PRIVACY.md` | Canonical Markdown mirror of the Privacy Policy. |
 | `llms.txt` | Clean plain-text summary of capabilities, privacy guarantees, and official links for AI assistants. |
 | `robots.txt` | Explicitly allows search engines and AI crawlers (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, `*`) + declares `Sitemap:` URL. |
@@ -48,7 +48,7 @@ Every Chrome extension built by WebUtilityStudio MUST follow a single Side Panel
    - Always add `target="_blank" rel="noopener noreferrer"` on external Chrome Web Store, YouTube, and cross-site links where appropriate.
    - `Watch Demo` / `Watch Demo Video` hero CTA buttons MUST link directly to `https://www.youtube.com/watch?v=<ID>` (not local `#` anchors or relative stubs).
 3. **Metric Consistency:**
-   - Translation counts vs UI localization counts (e.g. `57 translation languages` vs `54 UI languages`) MUST be stated unambiguously and match verbatim across `index.html`, `privacy.html`, `llms.txt`, and `webutilitystudio.github.io/index.html`.
+   - Keep language and capability counts (e.g. `54 languages`) consistent verbatim across `index.html`, `privacy.html`, `llms.txt`, and `webutilitystudio.github.io/index.html`.
 
 ---
 
