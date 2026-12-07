@@ -6,17 +6,18 @@ Unified engineering, UI, privacy, and publishing standard for all current and fu
 
 ## 1. `<slug>-privacy` Repository Checklist
 
-Every extension documentation site hosted under `https://webutilitystudio.github.io/<slug>-privacy/` MUST include all 8 files on the `main` branch:
+Every extension documentation site hosted under `https://webutilitystudio.github.io/<slug>-privacy/` MUST include all 9 files on the `main` branch:
 
 | File | Purpose |
 | :--- | :--- |
 | `index.html` | Product landing page, core capabilities, 3-step guide, FAQ, and valid JSON-LD (`SoftwareApplication` + `VideoObject` + `sameAs`). |
 | `privacy.html` | Styled HTML Privacy Policy (Light/Dark parity with `index.html`) linked from header, CTA, footer, and Chrome Web Store dashboard. |
-| `uninstall.html` | Zero-tracking exit & feedback survey form. |
+| `support.html` | Dedicated **Help, FAQ & Contact Support** page linked from CWS Support URL, website nav, and extension `Feedback` footer (zero `uninstall` mentions). |
+| `uninstall.html` | Zero-tracking exit survey page reserved strictly for `chrome.runtime.setUninstallURL`. |
 | `PRIVACY.md` | Canonical Markdown mirror of the Privacy Policy. |
 | `llms.txt` | Clean plain-text summary of capabilities, privacy guarantees, and official links for AI assistants. |
 | `robots.txt` | Explicitly allows search engines and AI crawlers (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, `*`) + declares `Sitemap:` URL. |
-| `sitemap.xml` | Lists the root URL (`/`), `privacy.html`, and `uninstall.html`. |
+| `sitemap.xml` | Lists the root URL (`/`), `privacy.html`, `support.html`, and `uninstall.html`. |
 | `.nojekyll` | Empty marker file ensuring GitHub Pages serves static files directly without Jekyll processing. |
 
 ---
@@ -70,5 +71,5 @@ Every product card on `https://webutilitystudio.github.io/` MUST have exact stru
 After publishing changes to `main` across `<slug>-privacy` and `webutilitystudio.github.io`:
 
 1. Wait ~45 seconds for GitHub Pages to finish building.
-2. Verify `HTTP/2 200` on every URL (`/`, `privacy.html`, `uninstall.html`, `PRIVACY.md`, `llms.txt`, `robots.txt`, `sitemap.xml`).
+2. Verify `HTTP/2 200` on every URL (`/`, `privacy.html`, `support.html`, `uninstall.html`, `PRIVACY.md`, `llms.txt`, `robots.txt`, `sitemap.xml`).
 3. Verify live HTML `href` values for `Watch Demo` / `Watch Demo Video` match `https://www.youtube.com/watch?v=...` and zero hardcoded version numbers appear on public pages.
